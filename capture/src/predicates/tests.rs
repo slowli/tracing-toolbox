@@ -3,7 +3,6 @@
 use predicates::{
     constant::always,
     ord::{eq, gt},
-    prelude::*,
     reflection::{Case, Product},
     str::{ends_with, starts_with},
 };

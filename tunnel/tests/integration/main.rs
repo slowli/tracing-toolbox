@@ -74,7 +74,7 @@ fn assert_span_management(events: &[TracingEvent]) {
         }
     }
     assert!(alive_spans.is_empty());
-    assert!(open_spans.is_empty());
+    assert_eq!(open_spans, [] as [u64; 0]);
 }
 
 #[test]
