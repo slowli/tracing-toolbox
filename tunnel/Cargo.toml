@@ -9,7 +9,7 @@ repository.workspace = true
 readme = "README.md"
 keywords = ["tracing", "logging", "wasm"]
 categories = ["development-tools::debugging", "development-tools::ffi", "wasm"]
-description = "Tunnelling tracing information across API boundary"
+description = "Tunneling tracing information across API boundary"
 
 [package.metadata.docs.rs]
 all-features = true

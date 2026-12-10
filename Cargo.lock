@@ -696,7 +696,7 @@ dependencies = [
 
 [[package]]
 name = "tracing-capture"
-version = "0.2.0-beta.1"
+version = "0.2.0-beta.2"
 dependencies = [
  "assert_matches",
  "doc-comment",
@@ -746,7 +746,7 @@ dependencies = [
 
 [[package]]
 name = "tracing-tunnel"
-version = "0.2.0-beta.1"
+version = "0.2.0-beta.2"
 dependencies = [
  "assert_matches",
  "doc-comment",

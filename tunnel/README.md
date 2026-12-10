@@ -1,4 +1,4 @@
-# Tunnelling Tracing Information Across API Boundary
+# Tunneling Tracing Information Across API Boundary
 
 [![Build status](https://github.com/slowli/tracing-toolbox/actions/workflows/ci.yml/badge.svg)](https://github.com/slowli/tracing-toolbox/actions/workflows/ci.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%2FApache--2.0-blue)](https://github.com/slowli/tracing-toolbox#license)
@@ -32,7 +32,7 @@ Add this to your `Crate.toml`:
 
 ```toml
 [dependencies]
-tracing-tunnel = "0.2.0-beta.1"
+tracing-tunnel = "0.2.0-beta.2"
 ```
 
 Note that the both pieces of functionality described above are gated behind opt-in features;

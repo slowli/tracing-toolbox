@@ -1,4 +1,4 @@
-//! Tunnelling tracing information across an API boundary.
+//! Tunneling tracing information across an API boundary.
 //!
 //! This crate provides [tracing] infrastructure helpers allowing to transfer tracing events
 //! across an API boundary:
@@ -162,7 +162,7 @@
 #![cfg_attr(not(feature = "std"), no_std)]
 // Documentation settings.
 #![cfg_attr(docsrs, feature(doc_cfg))]
-#![doc(html_root_url = "https://docs.rs/tracing-tunnel/0.2.0-beta.1")]
+#![doc(html_root_url = "https://docs.rs/tracing-tunnel/0.2.0-beta.2")]
 
 #[cfg(feature = "receiver")]
 pub use crate::receiver::{
