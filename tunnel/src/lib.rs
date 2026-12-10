@@ -1,4 +1,4 @@
-//! Tunnelling tracing information across an API boundary.
+//! Tunneling tracing information across an API boundary.
 //!
 //! This crate provides [tracing] infrastructure helpers allowing to transfer tracing events
 //! across an API boundary:
