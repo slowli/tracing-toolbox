@@ -28,6 +28,7 @@ use crate::{CallSiteData, MetadataId, ROOT_SPAN_ID, RawSpanId, TracingEvent};
 /// Span stacks are tracked per thread and removed once a thread exits all its spans. If a thread
 /// terminates with spans still entered (e.g., because a span guard was leaked), its stack is
 /// retained for the lifetime of the sender.
+#[cfg_attr(docsrs, doc(cfg(all(feature = "std", feature = "sender"))))]
 #[derive(Debug, Default)]
 pub struct Synced(Mutex<State>);
 

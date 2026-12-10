@@ -160,6 +160,7 @@ impl<F: Fn(TracingEvent) + 'static> TracingEventSender<F, Synced> {
     /// The hook may be called while holding a lock shared by all threads (this ensures that call
     /// sites are registered before they are referenced), so it should not block for long,
     /// and must not emit tracing events / spans to this subscriber, which would deadlock.
+    #[cfg_attr(docsrs, doc(cfg(feature = "std")))]
     pub fn sync(on_event: F) -> Self {
         Self {
             next_span_id: AtomicU32::new(1), // 0 is invalid span ID
