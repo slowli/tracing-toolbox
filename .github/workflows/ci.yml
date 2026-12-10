@@ -98,32 +98,6 @@ jobs:
         run: cargo build -p tracing-tunnel --lib --no-default-features --features sender --target thumbv7m-none-eabi -Z avoid-dev-deps
       - name: Build capture
         run: cargo build -p tracing-capture --lib --no-default-features -Z avoid-dev-deps
-
-  document:
-    if: github.event_name == 'push'
-    needs:
-      - build
-      - build-msrv
-      - build-nightly
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v7
-
-      - name: Install Rust
-        uses: dtolnay/rust-toolchain@master
-        with:
-          toolchain: ${{ env.nightly }}
-
-      - name: Cache cargo build
-        uses: actions/cache@v6
-        with:
-          path: target
-          key: ${{ runner.os }}-document-cargo-${{ hashFiles('**/Cargo.lock') }}
-          restore-keys: ${{ runner.os }}-document-cargo
-
       - name: Build docs
         run: |
           cargo clean --doc && \
@@ -133,10 +107,10 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
-        # if: github.event_name == 'push' && github.ref_type == 'branch'
+        if: github.event_name == 'push' && github.ref_type == 'branch'
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
-        # if: github.event_name == 'push' && github.ref_type == 'branch'
+        if: github.event_name == 'push' && github.ref_type == 'branch'
         with:
           path: 'target/doc'
 
@@ -145,7 +119,7 @@ jobs:
       - build
       - build-msrv
       - build-nightly
-    # if: github.event_name == 'push' && github.ref_type == 'branch'
+    if: github.event_name == 'push' && github.ref_type == 'branch'
     permissions:
       pages: write
       id-token: write
