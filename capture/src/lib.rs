@@ -54,7 +54,7 @@
 //! [`tracing-fluent-assertions`]: https://docs.rs/tracing-fluent-assertions
 
 // Documentation settings.
-#![doc(html_root_url = "https://docs.rs/tracing-capture/0.2.0-beta.1")]
+#![doc(html_root_url = "https://docs.rs/tracing-capture/0.2.0-beta.2")]
 
 use std::{cmp, fmt, ops, ptr};
 
